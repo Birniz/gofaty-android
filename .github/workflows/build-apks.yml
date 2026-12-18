@@ -1,5 +1,5 @@
 
-name: Build Gofaty Android APKs
+- name: Build Gofaty Android APKs
 
 on:
   workflow_dispatch:
