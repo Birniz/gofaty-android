@@ -265,3 +265,4 @@ private fun ProductRow(product: Product, quantity: Int, onAdd: () -> Unit, onRem
         }
     }
 }
+
